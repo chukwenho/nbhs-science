@@ -68,7 +68,7 @@ const completePackage: Resource = {
   type: "archive",
 };
 
-const agendaResource = (filename: string, date: "07" | "08" | "11", format: "pdf" | "doc"): Resource => {
+const agendaResource = (filename: string, date: "07" | "08" | "11" | "14" | "15" | "18", format: "pdf" | "doc"): Resource => {
   return {
     title: `December ${Number(date)}, 2026 — ${format === "pdf" ? "Printable Agenda (PDF)" : "Editable Agenda (Word)"}`,
     description:
@@ -437,6 +437,342 @@ export const december2026PLCSessions: PLCSession[] = [
         "A marked strength, remaining gap, and unanswered question.",
         "One next instructional action that preserves the criterion.",
         "A follow-up check, teaching date, limitation, and review date.",
+      ],
+    },
+  },
+  {
+    id: "plc-2026-12-14-plan-one-question",
+    date: "2026-12-14",
+    displayDate: "Monday, December 14, 2026",
+    title: "Plan One Question That Gets Students Explaining",
+    subtitle: "Use Friday’s student work to plan a better discussion.",
+    duration,
+    audience,
+    alignment:
+      "Lesson Internalization Tool (2026–27): Every Day Q1–Q3—content and language objectives, relevance, evidence of mastery, student knowledge and access, and the key thinking moment; Pre-Lesson Sharing.",
+    objectives: [
+      "Use December 11’s finding to name one idea students still need to explain, or name the evidence gap.",
+      "Try one discussion question as a student and define a clear success criterion for the science explanation.",
+      "Plan Think → Share → Write so every student has protected thinking time and gives an individual explanation.",
+      "Choose one change, retain required supports, and record the individual check, teaching date, and evidence-review date.",
+    ],
+    whatToBring: [
+      "December 11’s finding and 3–5 anonymous responses if available.",
+      "One upcoming science lesson with its text, data, or model.",
+      "Existing lesson notes; without aligned work, plan the question to check rather than claim a finding.",
+    ],
+    agenda: [
+      {
+        time: "0:00",
+        duration: "4 min",
+        activity: "Return to Friday’s finding",
+        description:
+          "Point to one response and what it shows. Name one idea students still need to explain. Keep the same lesson focus and criterion. Without aligned work, plan the question to check rather than claim a finding.",
+        lead: "all",
+      },
+      {
+        time: "4:00",
+        duration: "6 min",
+        activity: "Try the question as a student",
+        description:
+          "Answer it yourself using the lesson’s text, data, or model. Name what a strong explanation must include, then check the science goal and the language students need. If no exemplar exists, write one.",
+        lead: "all",
+      },
+      {
+        time: "10:00",
+        duration: "18 min",
+        activity: "Share and improve the question",
+        description:
+          "Pairs: two 9-minute turns—context (2), questions (4), teacher decision (3). Triads: three 6-minute turns—1/3/2. Partners ask where students may get stuck and what support preserves the thinking. The teacher chooses one change or explains why the plan holds.",
+        lead: "all",
+      },
+      {
+        time: "28:00",
+        duration: "12 min",
+        activity: "Plan Think → Share → Write",
+        description:
+          "Give every student quiet thinking time first, then a partner explanation, then an individual written response. Name the evidence students revisit and the listening prompt you will use. Required accommodations and language supports stay in place.",
+        lead: "all",
+      },
+      {
+        time: "40:00",
+        duration: "6 min",
+        activity: "Save the plan for Tuesday",
+        description:
+          "Record the question, success criterion, teaching date, and evidence-review date. Bring the same lesson and notes Tuesday, December 15. If the lesson is not taught before Friday, label the plan untested and set a later review.",
+        lead: "all",
+      },
+    ],
+    facilitatorNotes: [
+      {
+        slide: "Slides 1–6",
+        role: "all",
+        note:
+          "Use the provided deck and PDF agenda. Build on December 11’s finding and keep one lesson, question, and criterion across this cycle. Questions come before advice; the teacher chooses the change. Retain required accommodations, language and home-language supports, models, and lab safety. Protect quiet thinking before sharing and keep work anonymous. Talk is practice, not proof of mastery; look at each student’s written explanation. An untaught plan remains untested and needs a later review date.",
+      },
+    ],
+    slidesUrl: "",
+    slidesDownloadUrl: asset("2026-12-14_Plan_One_Question_Professional.pptx"),
+    slidesDownloads: [
+      {
+        label: "December 14 PLC — Editable PowerPoint",
+        filename: "2026-12-14_Plan_One_Question_Professional.pptx",
+        url: asset("2026-12-14_Plan_One_Question_Professional.pptx"),
+        type: "pptx",
+      },
+    ],
+    agendaPdf: {
+      label: "December 14 PLC — Printable Agenda",
+      filename: "NBHS_Science_PLC_Agenda_2026-12-14.pdf",
+      url: asset("NBHS_Science_PLC_Agenda_2026-12-14.pdf"),
+      type: "pdf",
+    },
+    agendaVersion: "Provided December 2026 agenda in PDF",
+    resources: [
+      agendaResource("NBHS_Science_PLC_Agenda_2026-12-14.pdf", "14", "pdf"),
+      deckResource(
+        "2026-12-14_Plan_One_Question_Professional.pptx",
+        "December 14 PLC — Original Editable PowerPoint",
+      ),
+      lessonTool,
+      preLesson,
+    ],
+    sessionInfo: {
+      overview:
+        "Teachers use December 11’s student-work finding to plan one question that asks students to explain the science. They keep the lesson focus and criterion, answer the question using the lesson’s text, data, or model, and name what a strong explanation must include. Without aligned work, they plan what to check rather than claim a finding.\n\nPre-lesson sharing helps the teacher choose one change or explain why the plan holds. Think → Share → Write protects quiet thinking, gives students a partner explanation, and ends with each student’s written response. Required accommodations, language and home-language supports, models, and lab safety stay in place. Teachers use existing notes to record the question, criterion, individual check, and dates; an untaught plan stays untested until a later evidence review.",
+      whyItMatters:
+        "Trying the question first makes the science and language demands visible. Partner talk gives students practice, but participation is not mastery; the individual explanation provides evidence to read against the criterion.",
+      learningArc:
+        "December 11’s finding → December 14 plans one question and Think → Share → Write → December 15 rehearses the prompt, revision, and new individual check → December 18 reviews the work and chooses the next step. Keep the same lesson, question, and criterion across December 14, 15, and 18.",
+      teacherTakeaways: [
+        "One discussion question linked to a finding or a clearly stated evidence gap.",
+        "A clear success criterion and a strong explanation or exemplar.",
+        "A Think → Share → Write plan with an individual check and required supports.",
+        "Existing notes with teaching and evidence-review dates, including a later review if untaught.",
+      ],
+    },
+  },
+  {
+    id: "plc-2026-12-15-practice-discussion-check",
+    date: "2026-12-15",
+    displayDate: "Tuesday, December 15, 2026",
+    title: "Practice the Discussion, Then Check Each Student",
+    subtitle: "Make the student’s next action after a prompt clear.",
+    duration,
+    audience,
+    alignment:
+      "Lesson Internalization Tool (2026–27): Every Day Q3–Q4—the key thinking moment, anticipated responses, prompts that maintain cognitive lift, supports, pacing, and materials; Pre-Lesson Sharing.",
+    objectives: [
+      "Keep Monday’s same lesson, question, criterion, and Think → Share → Write plan.",
+      "Anticipate a strong response and a partial or mistaken response, then identify the reasoning and evidence to revisit.",
+      "Rehearse one prompt that returns the thinking to the student and allows at least five seconds of wait time.",
+      "Plan revision for feedback use and a new individual task for application, with required supports and an honest evidence-review plan.",
+    ],
+    whatToBring: [
+      "Monday’s lesson, question, criterion, and Think → Share → Write plan.",
+      "Any actual student response since Monday; if untaught, use a clearly labeled anticipated response.",
+      "Your planned individual check and existing lesson notes.",
+    ],
+    agenda: [
+      {
+        time: "0:00",
+        duration: "4 min",
+        activity: "Return to Monday’s plan",
+        description:
+          "Keep the same question, criterion, and Think → Share → Write steps. If the lesson was taught, use an actual student response. If not, say so and work from a clearly labeled anticipated response.",
+        lead: "all",
+      },
+      {
+        time: "4:00",
+        duration: "6 min",
+        activity: "Anticipate two student responses",
+        description:
+          "Describe one strong response and one partial or mistaken response. Identify the missing reasoning and the evidence, data, text, or model the student should revisit. Do not plan to supply the answer.",
+        lead: "all",
+      },
+      {
+        time: "10:00",
+        duration: "18 min",
+        activity: "Rehearse one teacher prompt",
+        description:
+          "Pairs: two 9-minute turns—context (2), rehearsal (4), refinement (3). Triads: three 6-minute turns—1/3/2. One partner plays the student. Ask a prompt that sends the student back to evidence, wait at least five seconds, then refine the wording.",
+        lead: "all",
+      },
+      {
+        time: "28:00",
+        duration: "12 min",
+        activity: "Plan the revision and the check",
+        description:
+          "Students revise their first answer after the discussion, then complete a short new task alone on the same criterion. Keep required accommodations and language supports. Plan what you will look for in each piece.",
+        lead: "all",
+      },
+      {
+        time: "40:00",
+        duration: "6 min",
+        activity: "Prepare Friday’s evidence",
+        description:
+          "Choose 3–5 anonymous individual responses across a range of understanding. Note the teaching date, supports used, and whether the work is initial, revised, or a new check. Bring the work Friday, December 18, or set a later review.",
+        lead: "all",
+      },
+    ],
+    facilitatorNotes: [
+      {
+        slide: "Slides 1–6",
+        role: "all",
+        note:
+          "Use the provided deck and PDF agenda with Monday’s same lesson, question, and criterion. The teacher chooses the prompt after rehearsal; do not supply the answer. Protect thinking time, including at least five seconds after the prompt, and retain required accommodations, language and home-language supports, models, and lab safety. Revision shows feedback use; the new comparable individual task shows application, with no further corrective prompt and required supports intact. Keep initial, revised, and new-check work separate and anonymous. Participation is not mastery, and an untaught plan remains untested with a later review date.",
+      },
+    ],
+    slidesUrl: "",
+    slidesDownloadUrl: asset("2026-12-15_Practice_Discussion_and_Check_Professional.pptx"),
+    slidesDownloads: [
+      {
+        label: "December 15 PLC — Editable PowerPoint",
+        filename: "2026-12-15_Practice_Discussion_and_Check_Professional.pptx",
+        url: asset("2026-12-15_Practice_Discussion_and_Check_Professional.pptx"),
+        type: "pptx",
+      },
+    ],
+    agendaPdf: {
+      label: "December 15 PLC — Printable Agenda",
+      filename: "NBHS_Science_PLC_Agenda_2026-12-15.pdf",
+      url: asset("NBHS_Science_PLC_Agenda_2026-12-15.pdf"),
+      type: "pdf",
+    },
+    agendaVersion: "Provided December 2026 agenda in PDF",
+    resources: [
+      agendaResource("NBHS_Science_PLC_Agenda_2026-12-15.pdf", "15", "pdf"),
+      deckResource(
+        "2026-12-15_Practice_Discussion_and_Check_Professional.pptx",
+        "December 15 PLC — Original Editable PowerPoint",
+      ),
+      lessonTool,
+      preLesson,
+    ],
+    sessionInfo: {
+      overview:
+        "Teachers return to Monday’s same lesson, question, criterion, and Think → Share → Write plan. They use actual work when available or a clearly labeled anticipated response when untaught. A strong response and a partial or mistaken response help locate the reasoning gap and the evidence the student should revisit.\n\nPairs or triads rehearse one prompt, let the student act, wait at least five seconds, and refine the wording. Teachers plan revision of the first answer for feedback use and a short new comparable individual task for application of the same reasoning, without another corrective prompt. Required accommodations, language and home-language supports, models, lab safety, and protected thinking time remain. Existing notes identify initial, revised, and new-check work, supports used, and realistic teaching and review dates; an untaught plan stays untested.",
+      whyItMatters:
+        "A prompt is useful when it points students back to evidence without taking over their reasoning. Revision shows use of discussion or feedback; a new individual task shows application. Keeping both distinct avoids treating participation or a corrected answer as mastery.",
+      learningArc:
+        "December 11’s finding → December 14 plans one question and Think → Share → Write → December 15 rehearses the prompt, revision, and new individual check → December 18 reviews the work and chooses the next step. Keep the same lesson, question, and criterion across December 14, 15, and 18.",
+      teacherTakeaways: [
+        "A strong and a partial or mistaken response, with the missing reasoning and evidence to revisit.",
+        "One rehearsed teacher prompt with protected wait time.",
+        "A revision task and a new comparable individual check on the same criterion, with required supports.",
+        "A plan for 3–5 anonymous responses, labeled by work type, with teaching and evidence-review dates.",
+      ],
+    },
+  },
+  {
+    id: "plc-2026-12-18-review-work-next-step",
+    date: "2026-12-18",
+    displayDate: "Friday, December 18, 2026",
+    title: "Look at Student Work, Then Choose the Next Step",
+    subtitle: "Check the explanation, not only who participated.",
+    duration,
+    audience,
+    alignment:
+      "Lesson Internalization Tool (2026–27), p. 4: After the Lesson—Reflection and Forward Planning; Post-Lesson Sharing: What Happened, What the Evidence Tells Us, What’s Next.",
+    objectives: [
+      "Name the actual lesson, question, criterion, teaching date, discussion, and supports used.",
+      "Read each response against the same criterion and separate initial work, revision for feedback use, and new-check application.",
+      "Cite one response to support a finding, name a remaining gap or uncertainty, and limit claims to the available work.",
+      "Choose one next step—keep, change, or extend—and record the next task, individual check, teaching date, review date, and limitation.",
+    ],
+    whatToBring: [
+      "The same lesson, question, and success criterion from December 14–15.",
+      "3–5 anonymous individual responses, with initial, revision, and new-check work when available.",
+      "Existing notes on the discussion, supports actually used, and teaching dates; if untaught, keep the plan untested and set a later review.",
+    ],
+    agenda: [
+      {
+        time: "0:00",
+        duration: "4 min",
+        activity: "Name what was taught",
+        description:
+          "State the lesson, question, criterion, and teaching date. Describe the discussion and the supports students used. Name which planned move was actually tried and what changed in the moment.",
+        lead: "all",
+      },
+      {
+        time: "4:00",
+        duration: "6 min",
+        activity: "Read the work first",
+        description:
+          "Read the same criterion across every response before speaking. Mark one strength and one remaining gap in each. Keep revisions and new-check responses separate; they answer different questions.",
+        lead: "all",
+      },
+      {
+        time: "10:00",
+        duration: "18 min",
+        activity: "What happened → evidence → next",
+        description:
+          "Pairs: two 9-minute turns—context (2), evidence and questions (4), teacher decision (3). Triads: three 6-minute turns—1/3/2. Cite one response. Name what remains uncertain. Questions come before advice; the teacher who taught decides.",
+        lead: "all",
+      },
+      {
+        time: "28:00",
+        duration: "12 min",
+        activity: "Choose keep, change, or extend",
+        description:
+          "Keep a routine that supported the reasoning, change one prompt or support for a shared gap, or extend secure reasoning to a new context. Choose one response. Keep grade-level demand and required supports.",
+        lead: "all",
+      },
+      {
+        time: "40:00",
+        duration: "6 min",
+        activity: "Record the next action",
+        description:
+          "Record the finding, the next task, the brief individual check, and both dates. Note one limitation: how many responses you read and who is not represented. If the lesson was not taught, the move remains untested.",
+        lead: "all",
+      },
+    ],
+    facilitatorNotes: [
+      {
+        slide: "Slides 1–6",
+        role: "all",
+        note:
+          "Use the provided deck and PDF agenda. Read anonymous individual work before advice, using the same lesson, question, and criterion. Separate revision for feedback use from new-check application; participation is context, not proof of mastery. Cite a response, distinguish observation from inference, and do not make class-wide or causal claims from a small sample. The teacher who taught chooses one next step. Preserve grade-level demand, required accommodations, language and home-language supports, models, lab safety, and protected thinking time. If evidence is missing, plan the check rather than claim improvement; an untaught move remains untested with realistic teaching and later review dates, including after the break if needed.",
+      },
+    ],
+    slidesUrl: "",
+    slidesDownloadUrl: asset("2026-12-18_Review_Work_and_Choose_Next_Step_Professional.pptx"),
+    slidesDownloads: [
+      {
+        label: "December 18 PLC — Editable PowerPoint",
+        filename: "2026-12-18_Review_Work_and_Choose_Next_Step_Professional.pptx",
+        url: asset("2026-12-18_Review_Work_and_Choose_Next_Step_Professional.pptx"),
+        type: "pptx",
+      },
+    ],
+    agendaPdf: {
+      label: "December 18 PLC — Printable Agenda",
+      filename: "NBHS_Science_PLC_Agenda_2026-12-18.pdf",
+      url: asset("NBHS_Science_PLC_Agenda_2026-12-18.pdf"),
+      type: "pdf",
+    },
+    agendaVersion: "Provided December 2026 agenda in PDF",
+    resources: [
+      agendaResource("NBHS_Science_PLC_Agenda_2026-12-18.pdf", "18", "pdf"),
+      deckResource(
+        "2026-12-18_Review_Work_and_Choose_Next_Step_Professional.pptx",
+        "December 18 PLC — Original Editable PowerPoint",
+      ),
+      lessonTool,
+      postLesson,
+    ],
+    sessionInfo: {
+      overview:
+        "Teachers name what was actually taught using the same lesson, question, and criterion from December 14–15. They describe the discussion, supports, and changes in the moment, then read individual work silently before speaking. Initial work, revision for feedback use, and new-check application remain separate so each finding answers the right question.\n\nPost-lesson sharing moves from what happened to evidence and then to the teacher’s decision. Each teacher cites one response, names uncertainty, and chooses one next step: keep, change, or extend. Participation is not mastery, and a small sample cannot represent every student or establish cause. The next task preserves grade-level demand, required accommodations, language and home-language supports, models, lab safety, and protected thinking time. Existing notes record the finding, limitation, individual check, and teaching and review dates; missing evidence calls for a check, while an untaught plan remains untested until a later review.",
+      whyItMatters:
+        "Reading individual explanations against one criterion keeps the next teaching step tied to scientific reasoning rather than who talked. Separating feedback use from application and naming who is not represented makes the finding useful without overstating what the work shows.",
+      learningArc:
+        "December 11’s finding → December 14 plans one question and Think → Share → Write → December 15 rehearses the prompt, revision, and new individual check → December 18 reviews the work and chooses the next step. Keep the same lesson, question, and criterion, then set a realistic follow-up review date rather than assume another PLC session.",
+      teacherTakeaways: [
+        "An actual lesson context and work marked against the same criterion.",
+        "One supported finding, with revision and new-check application kept separate.",
+        "One chosen next step and task that preserve grade-level demand and required supports.",
+        "A brief individual check, teaching and review dates, and a limitation or open question.",
       ],
     },
   },

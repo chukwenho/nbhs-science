@@ -1,0 +1,5 @@
+{
+  "routes": [
+    { "path": "/", "title": "NBHS Science Department PLC Dashboard" }
+  ]
+}

@@ -154,7 +154,7 @@ function CurrentYearWorkspace({ onNavigate }: { onNavigate: (view: MainView, ses
               );
             })}
           </div>
-          <div className="px-5 md:px-6 py-3 flex flex-col md:flex-row md:items-center md:justify-between gap-3" style={{ backgroundColor: "#FAFAFA" }}><p className="text-[12px] leading-relaxed" style={{ fontFamily: "'Inter', sans-serif", color: "#555" }}>December 7–11 PLC Cycle: Monday, plan one lesson adjustment from student evidence. Tuesday, rehearse feedback and plan a revision and a new individual learning check. Friday, review the follow-up evidence and choose the next action. Keep the same lesson focus and criterion across the week; if the lesson is untaught, schedule a later evidence review. The original PowerPoints, matching agendas, weekly overview, and complete 11-file ZIP are linked in each session. Use existing lesson notes and maintain required supports; the cycle applies to all grades 9–12 science courses.</p><button onClick={() => onNavigate("plc")} className="flex-shrink-0 text-[10px] font-black uppercase tracking-widest" style={{ color: "#B30000" }}>Open PLC Series →</button></div>
+          <div className="px-5 md:px-6 py-3 flex flex-col md:flex-row md:items-center md:justify-between gap-3" style={{ backgroundColor: "#FAFAFA" }}><p className="text-[12px] leading-relaxed" style={{ fontFamily: "'Inter', sans-serif", color: "#555" }}>December 14–18 PLC Cycle: Monday, use December 11’s finding to plan one question and Think → Share → Write. Tuesday, practice the discussion prompt, plan revision, and check each student with a short new task. Friday, read student work against the same criterion and choose Keep, Change, or Extend. Keep the same lesson focus, question, and criterion across the week. The three original PowerPoints and three matching PDF agendas are linked to their sessions. Use existing lesson notes and retain required supports; the cycle applies to all grades 9–12 science courses. An untaught plan remains untested and receives a later evidence-review date.</p><button onClick={() => onNavigate("plc")} className="flex-shrink-0 text-[10px] font-black uppercase tracking-widest" style={{ color: "#B30000" }}>Open PLC Series →</button></div>
         </section>
 
         <section className="mt-7 p-5 md:p-6 border-l-4" style={{ borderColor: "#1A1A1A", backgroundColor: "#F4F4F4" }}>
@@ -657,7 +657,7 @@ function SessionDetail({ session }: { session: PLCSession }) {
               <StatusBadge status={getSessionStatus(session.date)} />
               {session.agendaVersion !== "Both" && (
                 <span className="text-[11px] font-semibold uppercase tracking-widest" style={{ color: "#888" }}>
-                  {session.agendaVersion === "OSE" ? "OpenSciEd Version" : "Gen-Ed Version"}
+                  {session.agendaVersion === "OSE" ? "OpenSciEd Version" : session.agendaVersion === "Gen-Ed" ? "Gen-Ed Version" : session.agendaVersion}
                 </span>
               )}
             </div>
